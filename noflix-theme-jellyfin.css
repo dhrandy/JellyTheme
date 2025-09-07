@@ -1,0 +1,123 @@
+/* Noflix Theme for Jellyfin Web */
+/* Inspired by popular streaming layouts, with a custom twist for Jellyfin */
+
+:root {
+  --primary-bg: #141414;
+  --secondary-bg: #181818;
+  --accent: #e50914;
+  --text-main: #fff;
+  --text-muted: #b3b3b3;
+  --card-bg: #222;
+  --card-hover: #333;
+  --shadow: 0 2px 8px rgba(0,0,0,0.7);
+  --border-radius: 8px;
+  --transition: 0.2s cubic-bezier(0.4,0,0.2,1);
+}
+
+/* Backgrounds */
+html, body, .mainDrawer, .mainAnimatedPage, .pageContainer {
+  background: var(--primary-bg) !important;
+  color: var(--text-main);
+}
+
+/* Header/Navbar */
+.skinHeader, .headerTabs {
+  background: var(--secondary-bg) !important;
+  border-bottom: 2px solid var(--accent);
+}
+.skinHeader, .headerTabs, .emby-tab-button {
+  color: var(--text-main) !important;
+  font-weight: bold;
+  font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+}
+.headerTabs .emby-tab-button.selected {
+  color: var(--accent) !important;
+  border-bottom: 3px solid var(--accent);
+}
+
+/* Hero Banner */
+.detailPagePrimaryImageContainer {
+  box-shadow: var(--shadow);
+  border-radius: var(--border-radius);
+  overflow: hidden;
+}
+.detailPageContent {
+  background: linear-gradient(90deg, var(--primary-bg) 70%, transparent);
+}
+
+/* Carousels (Horizontal Lists) */
+.itemsContainer,
+.verticalSection,
+.section0,
+.section1 {
+  background: transparent !important;
+}
+.itemsContainer .card,
+.itemsContainer .itemAction {
+  background: var(--card-bg) !important;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  transition: transform var(--transition), box-shadow var(--transition);
+  overflow: hidden;
+  border: none;
+}
+.itemsContainer .card:hover,
+.itemsContainer .itemAction:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 24px rgba(229,9,20,0.4);
+  z-index: 2;
+}
+
+/* Thumbnails */
+.cardImageContainer,
+.listItemImage {
+  border-radius: var(--border-radius);
+  overflow: hidden;
+}
+
+/* Play Button */
+.playButton, .fab {
+  background: var(--accent) !important;
+  color: #fff !important;
+  border: none !important;
+  border-radius: 50% !important;
+  box-shadow: var(--shadow);
+  transition: background var(--transition);
+}
+.playButton:hover, .fab:hover {
+  background: #b0060f !important;
+}
+
+/* Titles and Labels */
+.cardText, .cardName, .itemName {
+  color: var(--text-main) !important;
+  font-weight: bold;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.7);
+  font-size: 1.1em;
+}
+.cardInfo, .cardFooter {
+  color: var(--text-muted) !important;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  height: 8px;
+  background: var(--secondary-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--accent);
+  border-radius: 4px;
+}
+
+/* Misc */
+.button-link, .emby-button {
+  background: var(--accent) !important;
+  color: #fff !important;
+  border-radius: var(--border-radius);
+  border: none;
+  font-weight: bold;
+  transition: background var(--transition);
+}
+.button-link:hover, .emby-button:hover {
+  background: #b0060f !important;
+}
